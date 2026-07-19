@@ -1,60 +1,124 @@
-# 👨🏻‍💻 Diego Vieira
+# 👋 Olá, eu sou Diego Vieira de Souza
 
-**`Desenvolvedor Full Stack | Java, Node.js e JavaScript`**
+<div align="center">
 
-Olá! Sou Diego, Desenvolvedor Full Stack com foco no desenvolvimento de aplicações web utilizando Java, JavaScript, React e Node.js.
+# ☕ Java Back-end Developer | Full Stack Developer
 
-Tenho experiência na criação de APIs REST, integração com bancos de dados relacionais e não relacionais (SQL e NoSQL) e desenvolvimento de projetos completos do front-end ao back-end.
+### Construindo aplicações modernas com Java, Spring Boot, React e Cloud
 
-Também possuo conhecimentos em Docker, Kubernetes, Oracle Cloud Infrastructure (OCI), automação com n8n e práticas de DevOps.
+> **Learn. Build. Improve. Repeat.**
 
-Além do desenvolvimento web, possuo formação complementar em análise de dados, linguagem R, LGPD e qualidade de software, buscando sempre aplicar boas práticas de desenvolvimento, segurança e organização de código.
+<!-- Typing Animation -->
 
-Neste perfil compartilho projetos, estudos e aplicações desenvolvidas ao longo da minha jornada na área de tecnologia.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&center=true&vCenter=true&width=850&lines=Java+Back-end+Developer;Full+Stack+Developer;Spring+Boot+%7C+React+%7C+Docker;Oracle+Cloud+Infrastructure;Always+Learning+%F0%9F%9A%80" />
+
+<br>
+
+<a href="SEU_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:SEU_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/diegovieiradv">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-## 🏆 Certificações e Formação
+# 🧑‍💻 Sobre mim
 
-* Oracle Next Education (ONE) - Oracle + Alura
+```java
+Developer diego = new Developer();
+
+diego.setRole("Java Back-end Developer");
+diego.setLocation("Rio de Janeiro - RJ 🇧🇷");
+diego.setFocus("Java • Spring Boot • React • Docker • OCI");
+diego.setStatus("Always Learning 🚀");
+```
+
+Sou Desenvolvedor Full Stack com foco em **Java Back-end**, graduando em **Análise e Desenvolvimento de Sistemas**.
+
+Tenho experiência prática no desenvolvimento de APIs REST, aplicações Full Stack, bancos de dados relacionais e NoSQL, Docker, Oracle Cloud Infrastructure (OCI) e integração entre front-end e back-end.
+
+Atualmente concentro meus estudos em Java, Spring Boot, arquitetura de software, Docker, React, bancos de dados e computação em nuvem, sempre buscando escrever código limpo, escalável e de fácil manutenção.
+
+---
+
+# ⚡ Tech Stack
+
+## 🎨 Front-end
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite"/>
+</p>
+
+## ⚙️ Back-end
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express"/>
+</p>
+
+## 🗄️ Banco de Dados
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+</p>
+
+## ☁️ Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux"/>
+</p>
+
+---
+
+# 🚀 Em destaque
+
+* Desenvolvimento Back-end com Java e Spring Boot
+* APIs REST
+* React
+* Node.js
+* Docker
 * Oracle Cloud Infrastructure (OCI)
-* QA com Cypress
-* Análise de Dados
-* Linguagem R
-* LGPD
-* DevOps e Computação em Nuvem
+* PostgreSQL
+* MySQL
+* MongoDB
 
-### 🤖 Linguagens e Tecnologias
+---
 
-<img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+# 🎯 Objetivos
 
-<img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+* Desenvolver aplicações Java escaláveis.
+* Aprimorar conhecimentos em Spring Boot.
+* Evoluir em arquitetura de software.
+* Expandir conhecimentos em Cloud.
+* Contribuir com projetos Open Source.
+* Construir aplicações Full Stack completas.
 
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+---
 
-<img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+# 📚 Atualmente estudando
 
-<img align="left" alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+* Java
+* Spring Boot
+* React
+* Docker
+* Oracle Cloud Infrastructure (OCI)
+* PostgreSQL
+* APIs REST
+* Arquitetura de Software
 
-<img align="left" alt="NodeJS" title="NodeJS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
+---
 
-<img align="left" alt="MySQL" title="MySQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+<div align="center">
 
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+### ⭐ Obrigado pela visita!
 
-<img align="left" alt="Docker" title="Docker" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+**Sempre aprendendo. Sempre evoluindo.**
 
-<img align="left" alt="Kubernetes" title="Kubernetes" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" />
-
-<img align="left" alt="Linux" title="Linux" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-
-<img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-
-<img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-
-<img align="left" alt="Oracle Cloud" title="Oracle Cloud Infrastructure (OCI)" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
-
-<br>
-<br>
-<br>
-
+</div>
