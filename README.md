@@ -219,3 +219,42 @@ Java • Spring Boot • Spring Security • APIs REST • arquitetura de softwa
 - Evoluir em Cloud e Docker
 - Participar de projetos colaborativos
 - Contribuir com projetos Open Source
+
+---
+
+## Estatísticas do GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=diegovieiradv&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub de Diego Vieira de Souza" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegovieiradv&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas nos repositórios públicos" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=diegovieiradv&theme=github-dark&hide_border=true" alt="Sequência de contribuições diárias no GitHub" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diegovieiradv&theme=github-dark&hide_border=true&area=true" alt="Gráfico de atividade recente no GitHub" />
+</div>
+
+> As estatísticas de linguagens refletem apenas os repositórios públicos e não representam nível de experiência.
+
+---
+
+## Contato
+
+<div align="center">
+  <a href="https://github.com/diegovieiradv">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/diego-vieira-de-souza">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dvdiego87@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+</div>
+
+<div align="center">
+  <sub>Diego Vieira de Souza — Java Back-end Developer | Full Stack Developer</sub>
+</div>
