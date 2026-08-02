@@ -89,6 +89,9 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
   <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white" alt="Hibernate" />
   <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white" alt="Fastify" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/APIs%20REST-1f6feb?style=flat" alt="APIs REST" />
 </p>
 
 ### Front-end
@@ -121,22 +124,52 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-1f6feb?style=flat" alt="SQL" />
   <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white" alt="Sequelize" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
 </p>
 
-### Cloud, DevOps e ferramentas
+### Inteligência artificial e dados
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,maven,npm,postman,vscode,idea&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,maven,npm,postman,vscode,idea&theme=light" alt="Docker, Git, GitHub, Linux, Maven, npm, Postman, VS Code e IntelliJ IDEA" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python" />
+</picture>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/TF--IDF-6c757d?style=flat" alt="TF-IDF" />
+  <img src="https://img.shields.io/badge/Classifica%C3%A7%C3%A3o%20de%20textos-6c757d?style=flat" alt="Classificação de textos" />
+  <img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o%20de%20servi%C3%A7os%20de%20IA-6c757d?style=flat" alt="Integração de serviços de IA" />
+  <img src="https://img.shields.io/badge/Linguagem%20R-276DC3?style=flat&logo=r&logoColor=white" alt="Linguagem R" />
+  <img src="https://img.shields.io/badge/An%C3%A1lise%20de%20dados-6c757d?style=flat" alt="Análise de dados" />
+</p>
+
+<p align="center">Utilizadas em projetos e estudos — a Inteligência Artificial não é a minha especialização principal.</p>
+
+### Cloud, DevOps e infraestrutura
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,npm,postman,vscode,idea&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,npm,postman,vscode,idea&theme=light" alt="Docker, Git, GitHub, Linux, npm, Postman, VS Code e IntelliJ IDEA" />
 </picture>
 
 </div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/WSL2-4EAA25?style=flat&logo=linux&logoColor=white" alt="WSL2" />
+  <img src="https://img.shields.io/badge/GitHub%20Desktop-181717?style=flat&logo=github&logoColor=white" alt="GitHub Desktop" />
+  <img src="https://img.shields.io/badge/OpenCode-58A6FF?style=flat" alt="OpenCode" />
   <img src="https://img.shields.io/badge/Insomnia-5849BE?style=flat&logo=insomnia&logoColor=white" alt="Insomnia" />
+  <img src="https://img.shields.io/badge/Kubernetes%20%28introdut%C3%B3rio%29-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes (conhecimento introdutório)" />
 </p>
 
 ### Testes e qualidade
