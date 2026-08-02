@@ -153,3 +153,26 @@ diego.setStatus("Always Learning");
 | **CRUD React + Node** | Aplicação Full Stack de cadastro e gerenciamento de usuários | React, Node.js, Prisma, MongoDB Atlas | [Front-end](https://github.com/diegovieiradv/project-cadastro-usuarios) · [Back-end](https://github.com/diegovieiradv/project-node.js) |
 
 > Sem links de demonstração publicados no momento — todos os repositórios acima são públicos e foram confirmados.
+
+---
+
+## Formação e certificações
+
+### Formação acadêmica
+
+- **Graduação em Análise e Desenvolvimento de Sistemas** — UniCesumar (em andamento)
+
+### Certificações
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure%202025%20Certified%20Foundations%20Associate-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" />
+</p>
+
+### Formações e cursos complementares
+
+- **Oracle Next Education (ONE)** — Alura
+- **Formação Full Stack** — DevClub
+- **QA com Cypress**
+- **Análise de Dados** — Fiocruz
+- **LGPD** — Faetec
+- Cursos e estudos complementares em Java, back-end, cloud e desenvolvimento web
