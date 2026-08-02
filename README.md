@@ -176,3 +176,46 @@ diego.setStatus("Always Learning");
 - **Análise de Dados** — Fiocruz
 - **LGPD** — Faetec
 - Cursos e estudos complementares em Java, back-end, cloud e desenvolvimento web
+
+---
+
+## Trajetória
+
+### 2024
+
+- Início mais intenso dos estudos em desenvolvimento web: HTML, CSS e JavaScript
+- Formação Full Stack — DevClub
+- Início no Oracle Next Education (ONE)
+
+### 2025
+
+- Aprofundamento em Java e back-end: Spring Boot, APIs REST e bancos de dados
+- Testes e qualidade de software
+- Início da graduação em Análise e Desenvolvimento de Sistemas
+
+### 2026
+
+- Certificação Oracle Cloud Infrastructure Foundations Associate
+- Projetos com Java, Spring Boot, React, Node.js e Docker
+- Participação no Hackathon da No Country e desenvolvimento do InfoHub AI
+- Aprofundamento em Cloud, APIs, bancos de dados e integração Full Stack
+
+---
+
+## Atualmente estudando
+
+Java • Spring Boot • Spring Security • APIs REST • arquitetura de software • React • Docker • PostgreSQL • Oracle Cloud Infrastructure • integração de aplicações Full Stack • testes automatizados
+
+> Microsserviços são o próximo passo da minha evolução — ainda estou estruturando os estudos nessa direção, como conhecimento introdutório.
+
+---
+
+## Objetivos profissionais
+
+- Conseguir a primeira oportunidade profissional como desenvolvedor
+- Evoluir como desenvolvedor Java Back-end
+- Desenvolver APIs seguras e escaláveis
+- Aprofundar conhecimentos em arquitetura de software
+- Evoluir em Cloud e Docker
+- Participar de projetos colaborativos
+- Contribuir com projetos Open Source
