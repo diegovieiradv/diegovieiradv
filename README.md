@@ -370,7 +370,7 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 
 ---
 
-## Trajetória
+## Timeline de evolução
 
 ### 2024
 
@@ -395,7 +395,7 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 
 ## Atualmente estudando
 
-Java • Spring Boot • Spring Security • APIs REST • arquitetura de software • React • Docker • PostgreSQL • Oracle Cloud Infrastructure • integração de aplicações Full Stack • testes automatizados
+Java • Spring Boot • Spring Security • APIs REST • arquitetura de software • React • Docker • PostgreSQL • Oracle Cloud Infrastructure • integração de aplicações Full Stack • testes automatizados • inteligência artificial aplicada a projetos
 
 > Microsserviços são o próximo passo da minha evolução — ainda estou estruturando os estudos nessa direção, como conhecimento introdutório.
 
@@ -405,11 +405,12 @@ Java • Spring Boot • Spring Security • APIs REST • arquitetura de softwa
 
 - Conseguir a primeira oportunidade profissional como desenvolvedor
 - Evoluir como desenvolvedor Java Back-end
-- Desenvolver APIs seguras e escaláveis
+- Desenvolver APIs seguras, organizadas e escaláveis
 - Aprofundar conhecimentos em arquitetura de software
 - Evoluir em Cloud e Docker
 - Participar de projetos colaborativos
 - Contribuir com projetos Open Source
+- Continuar desenvolvendo aplicações Full Stack
 
 ---
 
