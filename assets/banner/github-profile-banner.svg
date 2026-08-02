@@ -15,6 +15,10 @@
       <stop offset="0%" stop-color="#388bfd" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#388bfd" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#161b22" stroke-width="1"/>
     </pattern>
@@ -25,7 +29,7 @@
   <rect width="1200" height="360" fill="url(#glowBottom)"/>
   <rect width="1200" height="360" fill="url(#grid)" opacity="0.5"/>
 
-  <rect x="0" y="0" width="1200" height="4" fill="#1f6feb"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
 
   <g font-family="Consolas, Menlo, monospace" fill="#58a6ff" opacity="0.18">
     <text x="64" y="84" font-size="34" font-weight="700">&lt;/&gt;</text>
@@ -49,8 +53,8 @@
 
   <text x="600" y="206" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="24" font-weight="600" fill="#58a6ff" letter-spacing="0.5">Java Back-end Developer&#160;&#160;|&#160;&#160;Full Stack Developer</text>
 
-  <text x="600" y="250" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="19" fill="#9da7b3" letter-spacing="2">JAVA • SPRING BOOT • REACT • DOCKER • OCI</text>
+  <text x="600" y="252" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="19" fill="#9da7b3" letter-spacing="2">JAVA • SPRING BOOT • REACT • DOCKER • OCI</text>
 
-  <rect x="430" y="278" width="340" height="46" rx="23" fill="#1f6feb"/>
+  <rect x="428" y="276" width="344" height="48" rx="24" fill="#1f6feb" stroke="#388bfd" stroke-width="1.5"/>
   <text x="600" y="307" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="1">Learn. Build. Improve. Repeat.</text>
 </svg>

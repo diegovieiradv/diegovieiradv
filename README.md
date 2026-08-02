@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner/github-profile-banner.svg" alt="Banner do perfil: Diego Vieira de Souza — Java Back-end Developer | Full Stack Developer" width="100%" />
+<img
+    src="./assets/banner/github-profile-banner.png"
+    alt="Banner do perfil de Diego Vieira de Souza — Java Back-end Developer | Full Stack Developer"
+    width="100%"
+  />
 
 </div>
 
