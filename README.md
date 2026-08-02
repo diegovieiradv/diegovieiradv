@@ -52,8 +52,23 @@ Developer diego = new Developer();
 diego.setRole("Java Back-end Developer");
 diego.setLocation("Rio de Janeiro - RJ, Brasil");
 diego.setFocus("Spring Boot, APIs REST, React, Docker e OCI");
+diego.setEducation("Análise e Desenvolvimento de Sistemas");
 diego.setStatus("Always Learning");
 ```
+
+## Foco profissional
+
+> **Oportunidade:** primeira experiência como desenvolvedor **Java Back-end**, **Full Stack** ou **júnior**.
+
+Frentes principais:
+
+- **Java Back-end** com Spring Boot, APIs REST e Spring Security
+- Bancos de dados relacionais e não relacionais
+- **Docker** e **Oracle Cloud Infrastructure**
+- Integração **Full Stack** (React, Node.js e APIs)
+- Qualidade e organização de código
+
+Construo aplicações com foco em APIs claras, seguras e de fácil manutenção — do banco de dados à interface.
 
 ## Tech Stack
 
