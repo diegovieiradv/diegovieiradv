@@ -348,9 +348,9 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 
 ### Formação acadêmica
 
-- **Graduação em Análise e Desenvolvimento de Sistemas** — UniCesumar (em andamento)
+- **Graduação em Análise e Desenvolvimento de Sistemas** — UniCesumar <img src="https://img.shields.io/badge/em%20andamento-1f6feb?style=flat" alt="Em andamento" />
 
-### Certificações
+### Certificação
 
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure%202025%20Certified%20Foundations%20Associate-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" />
@@ -362,8 +362,11 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 - **Formação Full Stack** — DevClub
 - **QA com Cypress**
 - **Análise de Dados** — Fiocruz
+- **Linguagem R**
 - **LGPD** — Faetec
-- Cursos e estudos complementares em Java, back-end, cloud e desenvolvimento web
+- Cursos e estudos complementares em Java, Spring Boot, desenvolvimento web, banco de dados, Cloud e DevOps
+
+> Formações e cursos complementares não substituem certificações oficiais — estou sempre em processo de aprendizado e evolução.
 
 ---
 
