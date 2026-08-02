@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Diego Vieira de Souza — Java Back-end Developer | Full Stack Developer</title>
+  <desc id="banner-desc">Banner com nome, cargo, tecnologias e a frase Learn. Build. Improve. Repeat.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1a"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a101c"/>
+    </linearGradient>
+    <radialGradient id="glowTop" cx="85%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBottom" cx="15%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#388bfd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glowTop)"/>
+  <rect width="1200" height="360" fill="url(#glowBottom)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity="0.5"/>
+
+  <rect x="0" y="0" width="1200" height="4" fill="#1f6feb"/>
+
+  <g font-family="Consolas, Menlo, monospace" fill="#58a6ff" opacity="0.18">
+    <text x="64" y="84" font-size="34" font-weight="700">&lt;/&gt;</text>
+    <text x="1084" y="300" font-size="30" font-weight="700">{&#160;}</text>
+  </g>
+
+  <g stroke="#388bfd" stroke-width="1.4" opacity="0.35">
+    <circle cx="1030" cy="90" r="4" fill="#388bfd"/>
+    <circle cx="1118" cy="128" r="3" fill="#58a6ff"/>
+    <circle cx="1076" cy="46" r="2.5" fill="#58a6ff"/>
+    <line x1="1030" y1="90" x2="1118" y2="128"/>
+    <line x1="1030" y1="90" x2="1076" y2="46"/>
+  </g>
+  <g stroke="#388bfd" stroke-width="1.4" opacity="0.25">
+    <circle cx="120" cy="300" r="4" fill="#388bfd"/>
+    <circle cx="210" cy="272" r="3" fill="#58a6ff"/>
+    <line x1="120" y1="300" x2="210" y2="272"/>
+  </g>
+
+  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="1">Diego Vieira de Souza</text>
+
+  <text x="600" y="206" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="24" font-weight="600" fill="#58a6ff" letter-spacing="0.5">Java Back-end Developer&#160;&#160;|&#160;&#160;Full Stack Developer</text>
+
+  <text x="600" y="250" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="19" fill="#9da7b3" letter-spacing="2">JAVA • SPRING BOOT • REACT • DOCKER • OCI</text>
+
+  <rect x="430" y="278" width="340" height="46" rx="23" fill="#1f6feb"/>
+  <text x="600" y="307" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="1">Learn. Build. Improve. Repeat.</text>
+</svg>
