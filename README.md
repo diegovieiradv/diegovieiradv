@@ -136,3 +136,20 @@ diego.setStatus("Always Learning");
 <p align="center">
   Testes de APIs&nbsp;&nbsp;•&nbsp;&nbsp;Boas práticas REST&nbsp;&nbsp;•&nbsp;&nbsp;Versionamento com Git&nbsp;&nbsp;•&nbsp;&nbsp;Organização e manutenção de código
 </p>
+
+---
+
+## Projetos em destaque
+
+| Projeto | Descrição | Stack | Repositório |
+|---|---|---|---|
+| **InfoHub AI** | Plataforma colaborativa de organização de conteúdo técnico com classificação, palavras-chave, histórico, conteúdos relacionados e integração com IA — desenvolvida em Hackathon da No Country | React, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, Docker, OCI | [Ver no GitHub](https://github.com/No-Country-simulation/G9-BR-Team-13) |
+| **Dev Burguer API** | API de gerenciamento de usuários, categorias, produtos e pedidos | Node.js, Express, Sequelize, PostgreSQL, Docker, JWT, Multer | [Ver no GitHub](https://github.com/diegovieiradv/project-dev-burguer-api) |
+| **Literalura** | Aplicação Java integrada à API Gutendex para pesquisa e gerenciamento de livros | Java, Spring Boot, PostgreSQL, JPA | [Ver no GitHub](https://github.com/diegovieiradv/project-challenge-literalura) |
+| **ForumHub** | API REST de fórum com autenticação e autorização | Java, Spring Boot, Spring Security, JWT, Flyway, MySQL | [Ver no GitHub](https://github.com/diegovieiradv/project-forum) |
+| **Med.Voll API** | API para gerenciamento de médicos e pacientes | Java, Spring Boot, Spring Security, Flyway, MySQL | [Ver no GitHub](https://github.com/diegovieiradv/project-med-voll-teste-gpt) |
+| **ScreenMatch** | Aplicação Java para consumo e organização de dados de filmes e séries | Java, Spring Boot, JPA | [Ver no GitHub](https://github.com/diegovieiradv/project-screenmatch-sem-web) |
+| **Tabela FIPE** | Aplicação Java que consome API pública para consulta de marcas, modelos e valores de veículos | Java, Spring Boot, API REST | [Ver no GitHub](https://github.com/diegovieiradv/project-tabela-fipe) |
+| **CRUD React + Node** | Aplicação Full Stack de cadastro e gerenciamento de usuários | React, Node.js, Prisma, MongoDB Atlas | [Front-end](https://github.com/diegovieiradv/project-cadastro-usuarios) · [Back-end](https://github.com/diegovieiradv/project-node.js) |
+
+> Sem links de demonstração publicados no momento — todos os repositórios acima são públicos e foram confirmados.
