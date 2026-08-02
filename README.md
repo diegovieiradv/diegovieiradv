@@ -35,3 +35,104 @@
 Desenvolvedor em transição de carreira, construindo APIs e aplicações Full Stack com Java, Spring Boot, React, Node.js e Docker.
 
 </div>
+
+---
+
+## Sobre mim
+
+Sou desenvolvedor em transição de carreira para a área de tecnologia, graduando em Análise e Desenvolvimento de Sistemas e com foco em Java Back-end e desenvolvimento Full Stack.
+
+Tenho experiência prática adquirida em projetos com Java, Spring Boot, Node.js, JavaScript, React, SQL, Docker, bancos de dados relacionais e não relacionais, APIs REST, Git, GitHub e Oracle Cloud Infrastructure. Também participei de projetos individuais e colaborativos, incluindo um Hackathon da No Country, com integração entre front-end, back-end, inteligência artificial e banco de dados.
+
+```java
+Developer diego = new Developer();
+
+diego.setRole("Java Back-end Developer");
+diego.setLocation("Rio de Janeiro - RJ, Brasil");
+diego.setFocus("Spring Boot, APIs REST, React, Docker e OCI");
+diego.setStatus("Always Learning");
+```
+
+## Tech Stack
+
+### Back-end
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=light" alt="Java, Spring Boot, Node.js e Express" />
+</picture>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
+</p>
+
+### Front-end
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=light" alt="HTML5, CSS3, JavaScript, React e Vite" />
+</picture>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Styled%20Components-DB7093?style=flat&logo=styledcomponents&logoColor=white" alt="Styled Components" />
+</p>
+
+### Bancos de dados
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light" alt="PostgreSQL, MySQL e MongoDB" />
+</picture>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-1f6feb?style=flat" alt="SQL" />
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+</p>
+
+### Cloud, DevOps e ferramentas
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,maven,npm,postman,vscode,idea&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,maven,npm,postman,vscode,idea&theme=light" alt="Docker, Git, GitHub, Linux, Maven, npm, Postman, VS Code e IntelliJ IDEA" />
+</picture>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
+  <img src="https://img.shields.io/badge/Insomnia-5849BE?style=flat&logo=insomnia&logoColor=white" alt="Insomnia" />
+</p>
+
+### Testes e qualidade
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cypress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cypress&theme=light" alt="Cypress" />
+</picture>
+
+</div>
+
+<p align="center">
+  Testes de APIs&nbsp;&nbsp;•&nbsp;&nbsp;Boas práticas REST&nbsp;&nbsp;•&nbsp;&nbsp;Versionamento com Git&nbsp;&nbsp;•&nbsp;&nbsp;Organização e manutenção de código
+</p>
