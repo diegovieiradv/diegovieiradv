@@ -417,8 +417,8 @@ Java • Spring Boot • Spring Security • APIs REST • arquitetura de softwa
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diegovieiradv&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub de Diego Vieira de Souza" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegovieiradv&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas nos repositórios públicos" />
+  <img src="https://github-readme-stats.shion.dev/api?username=diegovieiradv&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub de Diego Vieira de Souza" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=diegovieiradv&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas nos repositórios públicos" />
 </div>
 
 <div align="center">
