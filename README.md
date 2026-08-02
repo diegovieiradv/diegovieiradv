@@ -34,9 +34,7 @@
 
 <div align="center">
 
-> *"Learn. Build. Improve. Repeat."*
-
-Desenvolvedor em transição de carreira, construindo APIs e aplicações Full Stack com Java, Spring Boot, React, Node.js e Docker.
+> Desenvolvedor em transição de carreira, construindo APIs e aplicações Full Stack com **Java**, **Spring Boot**, **React**, **Node.js** e **Docker**.
 
 </div>
 
