@@ -448,5 +448,9 @@ Java • Spring Boot • Spring Security • APIs REST • arquitetura de softwa
 </div>
 
 <div align="center">
-  <sub>Diego Vieira de Souza — Java Back-end Developer | Full Stack Developer</sub>
+  <sub>
+    <b>Sempre aprendendo, construindo e evoluindo.</b><br />
+    Learn. Build. Improve. Repeat.<br /><br />
+    <a href="#diego-vieira-de-souza">Voltar ao topo</a>
+  </sub>
 </div>
