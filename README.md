@@ -12,7 +12,7 @@
 
 # Diego Vieira de Souza
 
-## Java Back-end Developer | Full Stack Developer
+## Graduando em ADS | Java Back-end & Full Stack | Buscando estágio
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+Back-end+Developer;Full+Stack+Developer;Spring+Boot+%26+REST+APIs;React%2C+Node.js+%26+Docker;Oracle+Cloud+Infrastructure;Always+Learning" alt="Digitação animada: Java Back-end Developer, Full Stack Developer, Spring Boot & REST APIs, React, Node.js & Docker, Oracle Cloud Infrastructure, Always Learning" />
 
@@ -23,6 +23,7 @@
   <a href="https://www.linkedin.com/in/diego-vieira-de-souza">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://portfolio-diego-vieira.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <a href="mailto:dvdiego87@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
@@ -42,7 +43,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor em transição de carreira para a área de tecnologia, graduando em Análise e Desenvolvimento de Sistemas e com foco em Java Back-end e desenvolvimento Full Stack.
+Sou graduando em Análise e Desenvolvimento de Sistemas pela UniCesumar, certificado Oracle Cloud Infrastructure Foundations Associate e desenvolvedor em transição de carreira, com foco em Java Back-end e Full Stack. Busco minha primeira oportunidade profissional em tecnologia, prioritariamente como estagiário.
 
 Tenho experiência prática adquirida em projetos com Java, Spring Boot, Node.js, JavaScript, React, SQL, Docker, bancos de dados relacionais e não relacionais, APIs REST, Git, GitHub e Oracle Cloud Infrastructure. Também participei de projetos individuais e colaborativos, incluindo um Hackathon da No Country, com integração entre front-end, back-end, inteligência artificial e banco de dados.
 
@@ -58,7 +59,7 @@ diego.setStatus("Always Learning");
 
 ## Foco profissional
 
-> **Oportunidade:** primeira experiência como desenvolvedor **Java Back-end**, **Full Stack** ou **júnior**.
+> **Oportunidade:** estágio em tecnologia, com foco em desenvolvimento de software, Java Back-end e Full Stack. Também estou aberto a oportunidades de nível júnior.
 
 Frentes principais:
 
@@ -69,6 +70,154 @@ Frentes principais:
 - Qualidade e organização de código
 
 Construo aplicações com foco em APIs claras, seguras e de fácil manutenção — do banco de dados à interface.
+
+## Projetos em destaque
+
+| Projeto | Descrição e tecnologias | Links |
+| --- | --- | --- |
+| **Sentinel** | Plataforma de observabilidade e gerenciamento de incidentes. Java 21, Spring Boot, Next.js, TypeScript, PostgreSQL, Docker, RBAC e multi-tenancy. | [Código](https://github.com/diegovieiradv/project-sentinel) · [Aplicação](https://project-sentinel-kohl.vercel.app) |
+| **Busca CEP** | Consulta de endereços via ViaCEP. Java 21, Spring Boot, Next.js, TypeScript e Docker. Documentação registra 58 testes de back-end e 9 de front-end. | [Código](https://github.com/diegovieiradv/project-busca-cep) · [Aplicação](https://project-busca-cep.vercel.app) |
+| **TechMind** | Projeto colaborativo do Hackathon Oracle ONE / No Country para organização e classificação de conteúdo técnico. Java, Spring Boot, React, Python, FastAPI, PostgreSQL e Docker. | [Código da equipe](https://github.com/No-Country-simulation/G9-BR-Team-13) |
+
+## Projetos complementares e de estudo
+
+<details>
+<summary>Ver outros projetos de Java, APIs REST e Full Stack</summary>
+
+<table>
+<tbody>
+<tr>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-forum">ForumHub</a></b>
+          <br />
+          <sub><em>API REST de fórum</em></sub>
+          <br /><br />
+          <sub>API REST de fórum com autenticação e autorização de usuários.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
+          <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Security" />
+          <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+          <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
+          <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-forum"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório ForumHub" /></a>
+        </div>
+      </td>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-dev-burguer-api">Dev Burguer API</a></b>
+          <br />
+          <sub><em>API de e-commerce</em></sub>
+          <br /><br />
+          <sub>API para gerenciamento de usuários, categorias, produtos e pedidos, com autenticação e upload de imagens.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+          <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" />
+          <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white" alt="Sequelize" />
+          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+          <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+          <img src="https://img.shields.io/badge/Multer-000000?style=flat" alt="Multer" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-dev-burguer-api"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Dev Burguer API" /></a>
+        </div>
+      </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-med-voll-teste-gpt">Med.Voll API</a></b>
+          <br />
+          <sub><em>API médica</em></sub>
+          <br /><br />
+          <sub>API para gerenciamento de médicos, pacientes e consultas, com autenticação e controle de acesso.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
+          <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Security" />
+          <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
+          <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-med-voll-teste-gpt"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Med.Voll API" /></a>
+        </div>
+      </td>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-challenge-literalura">Literalura</a></b>
+          <br />
+          <sub><em>Java + API Gutendex</em></sub>
+          <br /><br />
+          <sub>Aplicação Java integrada à API Gutendex para pesquisa, importação e gerenciamento de livros.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
+          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+          <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-challenge-literalura"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Literalura" /></a>
+        </div>
+      </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-cadastro-usuarios">CRUD React + Node</a></b>
+          <br />
+          <sub><em>Full Stack</em></sub>
+          <br /><br />
+          <sub>Aplicação Full Stack para cadastro e gerenciamento de usuários, com front-end em React e API em Node.js.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
+          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+          <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
+          <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-cadastro-usuarios"><img src="https://img.shields.io/badge/Front--end-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver front-end do CRUD React + Node" /></a>
+          <a href="https://github.com/diegovieiradv/project-node.js"><img src="https://img.shields.io/badge/Back--end-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver back-end do CRUD React + Node" /></a>
+        </div>
+      </td>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-screenmatch-sem-web">ScreenMatch</a></b>
+          <br />
+          <sub><em>Java + consumo de API</em></sub>
+          <br /><br />
+          <sub>Aplicação Java para consulta, processamento e persistência de informações de filmes e séries.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
+          <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
+          <img src="https://img.shields.io/badge/APIs%20REST-1f6feb?style=flat" alt="APIs REST" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-screenmatch-sem-web"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório ScreenMatch" /></a>
+        </div>
+      </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+        <div align="center">
+          <b><a href="https://github.com/diegovieiradv/project-tabela-fipe">Tabela FIPE</a></b>
+          <br />
+          <sub><em>Java + API pública</em></sub>
+          <br /><br />
+          <sub>Aplicação Java para consulta de marcas, modelos e valores de veículos usando a API pública da Tabela FIPE.</sub>
+          <br /><br />
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
+          <img src="https://img.shields.io/badge/APIs%20REST-1f6feb?style=flat" alt="APIs REST" />
+          <br /><br />
+          <a href="https://github.com/diegovieiradv/project-tabela-fipe"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Tabela FIPE" /></a>
+        </div>
+      </td>
+</tr>
+</tbody>
+</table>
+
+</details>
+
+---
 
 ## Tech Stack
 
@@ -99,8 +248,8 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=light" alt="HTML5, CSS3, JavaScript, React e Vite" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite&theme=light" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js e Vite" />
 </picture>
 
 </div>
@@ -189,161 +338,6 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 
 ---
 
-## Projetos em destaque
-
-<table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/No-Country-simulation/G9-BR-Team-13">InfoHub AI</a></b>
-          <br />
-          <sub><em>Hackathon No Country</em></sub>
-          <br /><br />
-          <sub>Plataforma para organização inteligente de conteúdo técnico, com classificação, palavras-chave, histórico de análises, conteúdos relacionados e integração entre front-end, back-end, IA e banco de dados.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
-          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-          <img src="https://img.shields.io/badge/OCI-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
-          <br /><br />
-          <a href="https://github.com/No-Country-simulation/G9-BR-Team-13"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório InfoHub AI" /></a>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-forum">ForumHub</a></b>
-          <br />
-          <sub><em>API REST de fórum</em></sub>
-          <br /><br />
-          <sub>API REST de fórum com autenticação e autorização de usuários.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Security" />
-          <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-          <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-forum"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório ForumHub" /></a>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-dev-burguer-api">Dev Burguer API</a></b>
-          <br />
-          <sub><em>API de e-commerce</em></sub>
-          <br /><br />
-          <sub>API para gerenciamento de usuários, categorias, produtos e pedidos, com autenticação e upload de imagens.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-          <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" />
-          <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white" alt="Sequelize" />
-          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-          <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-          <img src="https://img.shields.io/badge/Multer-000000?style=flat" alt="Multer" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-dev-burguer-api"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Dev Burguer API" /></a>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-med-voll-teste-gpt">Med.Voll API</a></b>
-          <br />
-          <sub><em>API médica</em></sub>
-          <br /><br />
-          <sub>API para gerenciamento de médicos, pacientes e consultas, com autenticação e controle de acesso.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Security" />
-          <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white" alt="Flyway" />
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-med-voll-teste-gpt"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Med.Voll API" /></a>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-challenge-literalura">Literalura</a></b>
-          <br />
-          <sub><em>Java + API Gutendex</em></sub>
-          <br /><br />
-          <sub>Aplicação Java integrada à API Gutendex para pesquisa, importação e gerenciamento de livros.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-          <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-challenge-literalura"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Literalura" /></a>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-cadastro-usuarios">CRUD React + Node</a></b>
-          <br />
-          <sub><em>Full Stack</em></sub>
-          <br /><br />
-          <sub>Aplicação Full Stack para cadastro e gerenciamento de usuários, com front-end em React e API em Node.js.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-          <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
-          <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-cadastro-usuarios"><img src="https://img.shields.io/badge/Front--end-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver front-end do CRUD React + Node" /></a>
-          <a href="https://github.com/diegovieiradv/project-node.js"><img src="https://img.shields.io/badge/Back--end-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver back-end do CRUD React + Node" /></a>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-screenmatch-sem-web">ScreenMatch</a></b>
-          <br />
-          <sub><em>Java + consumo de API</em></sub>
-          <br /><br />
-          <sub>Aplicação Java para consulta, processamento e persistência de informações de filmes e séries.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/JPA-F89820?style=flat" alt="JPA" />
-          <img src="https://img.shields.io/badge/APIs%20REST-1f6feb?style=flat" alt="APIs REST" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-screenmatch-sem-web"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório ScreenMatch" /></a>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <b><a href="https://github.com/diegovieiradv/project-tabela-fipe">Tabela FIPE</a></b>
-          <br />
-          <sub><em>Java + API pública</em></sub>
-          <br /><br />
-          <sub>Aplicação Java para consulta de marcas, modelos e valores de veículos usando a API pública da Tabela FIPE.</sub>
-          <br /><br />
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-          <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring&logoColor=white" alt="Spring Boot" />
-          <img src="https://img.shields.io/badge/APIs%20REST-1f6feb?style=flat" alt="APIs REST" />
-          <br /><br />
-          <a href="https://github.com/diegovieiradv/project-tabela-fipe"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório Tabela FIPE" /></a>
-        </div>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-> Todos os repositórios acima são públicos e foram confirmados. Sem links de demonstração publicados no momento.
-
----
-
 ## Formação e certificações
 
 ### Formação acadêmica
@@ -375,11 +369,11 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 ### 2024
 
 - Início mais intenso dos estudos em desenvolvimento web: HTML, CSS e JavaScript
-- Formação Full Stack — DevClub
-- Início no Oracle Next Education (ONE)
 
 ### 2025
 
+- Formação Full Stack — DevClub
+- Estudos pelo Oracle Next Education (ONE)
 - Aprofundamento em Java e back-end: Spring Boot, APIs REST e bancos de dados
 - Testes e qualidade de software
 - Início da graduação em Análise e Desenvolvimento de Sistemas
@@ -388,29 +382,14 @@ Construo aplicações com foco em APIs claras, seguras e de fácil manutenção 
 
 - Certificação Oracle Cloud Infrastructure Foundations Associate
 - Projetos com Java, Spring Boot, React, Node.js e Docker
-- Participação no Hackathon da No Country e desenvolvimento do InfoHub AI
+- Participação no Hackathon da No Country e desenvolvimento do TechMind
 - Aprofundamento em Cloud, APIs, bancos de dados e integração Full Stack
 
 ---
 
 ## Atualmente estudando
 
-Java • Spring Boot • Spring Security • APIs REST • arquitetura de software • React • Docker • PostgreSQL • Oracle Cloud Infrastructure • integração de aplicações Full Stack • testes automatizados • inteligência artificial aplicada a projetos
-
-> Microsserviços são o próximo passo da minha evolução — ainda estou estruturando os estudos nessa direção, como conhecimento introdutório.
-
----
-
-## Objetivos profissionais
-
-- Conseguir a primeira oportunidade profissional como desenvolvedor
-- Evoluir como desenvolvedor Java Back-end
-- Desenvolver APIs seguras, organizadas e escaláveis
-- Aprofundar conhecimentos em arquitetura de software
-- Evoluir em Cloud e Docker
-- Participar de projetos colaborativos
-- Contribuir com projetos Open Source
-- Continuar desenvolvendo aplicações Full Stack
+Java, Spring Boot, arquitetura de software, React, Docker, PostgreSQL, OCI, testes automatizados e inteligência artificial aplicada a projetos. Microsserviços e Kubernetes fazem parte dos estudos introdutórios.
 
 ---
 
@@ -442,6 +421,7 @@ Java • Spring Boot • Spring Security • APIs REST • arquitetura de softwa
   <a href="https://www.linkedin.com/in/diego-vieira-de-souza">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://portfolio-diego-vieira.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <a href="mailto:dvdiego87@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
