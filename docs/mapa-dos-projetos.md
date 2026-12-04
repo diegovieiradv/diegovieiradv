@@ -1,0 +1,94 @@
+# Mapa dos projetos
+
+[← Voltar ao perfil](../README.md)
+
+Uso este mapa para separar os projetos que representam meu trabalho atual dos exercícios, forks e versões que guardam a minha trajetória. Para uma avaliação rápida de estágio, recomendo começar pelo **Busca CEP**, pelo **Sentinel** e pelo **TechMind**.
+
+## Projetos autorais e colaborativos
+
+- [TechMind · hackathon ONE / No Country](https://github.com/No-Country-simulation/G9-BR-Team-13) — projeto em equipe; contribuições na interface e na integração da base de conhecimento.
+- [Busca CEP](https://github.com/diegovieiradv/project-busca-cep)
+- [Sentinel](https://github.com/diegovieiradv/project-sentinel)
+- [Portfólio profissional](https://github.com/diegovieiradv/portfolio-diego-vieira)
+- [Astra Artillery](https://github.com/diegovieiradv/astra-artillery)
+- [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main)
+- [AutoRent](https://github.com/diegovieiradv/project-car-rental)
+- [Code Connect](https://github.com/diegovieiradv/project-code-connect)
+
+## Java, APIs e integração
+
+- [ForumHub](https://github.com/diegovieiradv/project-forum)
+- [Med Fisio (repositório principal)](https://github.com/diegovieiradv/project-api-med-fisio)
+- [LiterAlura](https://github.com/diegovieiradv/project-challenge-literalura)
+- [project-tabela-fipe](https://github.com/diegovieiradv/project-tabela-fipe)
+- [project-screensound-java](https://github.com/diegovieiradv/project-screensound-java)
+- [project-frases-series-filmes](https://github.com/diegovieiradv/project-frases-series-filmes)
+
+## IA, cloud e qualidade
+
+- [alura-agente-rag](https://github.com/diegovieiradv/alura-agente-rag)
+- [project-nlw-ia](https://github.com/diegovieiradv/project-nlw-ia)
+- [project-nlw-sports-ia](https://github.com/diegovieiradv/project-nlw-sports-ia)
+- [project-netflix-com-ia](https://github.com/diegovieiradv/project-netflix-com-ia)
+- [project-ia](https://github.com/diegovieiradv/project-ia)
+- [Laboratório Cypress](https://github.com/diegovieiradv/project-teste-de-cypress)
+- [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/project-oracle-loud-infrastructure-banco-de-dados-e-infraestrutura-como-codigo-main)
+- [OCI: implantação de aplicação](https://github.com/diegovieiradv/oracle-cloud-infrastructure-implantacao-de-uma-aplicacao-na-nuvem-main)
+- [dio-desafio-feedback-bancario](https://github.com/diegovieiradv/dio-desafio-feedback-bancario)
+- [project-java-spring-boot-notebooklm](https://github.com/diegovieiradv/project-java-spring-boot-notebooklm)
+
+## Versões anteriores, complementos e forks
+
+Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/project-api-med-fisio), [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
+
+- [project-api](https://github.com/diegovieiradv/project-api)
+- [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med)
+- [project-api-med-fisio-web](https://github.com/diegovieiradv/project-api-med-fisio-web)
+- [project-med-voll-teste-gpt](https://github.com/diegovieiradv/project-med-voll-teste-gpt)
+- [project-dev-burguer-api](https://github.com/diegovieiradv/project-dev-burguer-api)
+- [project-dev-burguer-api-reserv](https://github.com/diegovieiradv/project-dev-burguer-api-reserv)
+- [project-dev-burguer-front-2](https://github.com/diegovieiradv/project-dev-burguer-front-2)
+- [project-cadastro-usuarios](https://github.com/diegovieiradv/project-cadastro-usuarios)
+- [project-node.js](https://github.com/diegovieiradv/project-node.js)
+- [project-perfil](https://github.com/diegovieiradv/project-perfil)
+- [project-buscador-de-filmes](https://github.com/diegovieiradv/project-buscador-de-filmes)
+- [project-screenmatch-interface](https://github.com/diegovieiradv/project-screenmatch-interface)
+- [project-screenmatch-sem-web](https://github.com/diegovieiradv/project-screenmatch-sem-web)
+- [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
+- [project-screenfrases-interface](https://github.com/diegovieiradv/project-screenfrases-interface)
+- [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork
+- [project-test](https://github.com/diegovieiradv/project-test)
+- [teste](https://github.com/diegovieiradv/teste)
+- [site-teste](https://github.com/diegovieiradv/site-teste)
+
+## Exercícios e fundamentos
+
+- [challenge-amigo-secreto_pt-main](https://github.com/diegovieiradv/challenge-amigo-secreto_pt-main)
+- [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
+- [devclub](https://github.com/diegovieiradv/devclub)
+- [html-css](https://github.com/diegovieiradv/html-css)
+- [logica-js-project2](https://github.com/diegovieiradv/logica-js-project2)
+- [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
+- [newproject](https://github.com/diegovieiradv/newproject)
+- [project-android](https://github.com/diegovieiradv/project-android)
+- [project-api-alurabooks](https://github.com/diegovieiradv/project-api-alurabooks)
+- [project-coca-cola](https://github.com/diegovieiradv/project-coca-cola)
+- [project-conta-banco](https://github.com/diegovieiradv/project-conta-banco)
+- [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
+- [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
+- [project-cordel](https://github.com/diegovieiradv/project-cordel)
+- [project-cronometro](https://github.com/diegovieiradv/project-cronometro)
+- [project-instagram](https://github.com/diegovieiradv/project-instagram)
+- [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
+- [project-jokenpo](https://github.com/diegovieiradv/project-jokenpo)
+- [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
+- [project-login](https://github.com/diegovieiradv/project-login)
+- [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
+- [project-model-arrays](https://github.com/diegovieiradv/project-model-arrays)
+- [project-nike](https://github.com/diegovieiradv/project-nike)
+- [project-petshop](https://github.com/diegovieiradv/project-petshop)
+- [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
+- [project-shopping-mobile](https://github.com/diegovieiradv/project-shopping-mobile)
+- [project-supermario-dev](https://github.com/diegovieiradv/project-supermario-dev)
+- [project-ultraemoji-combat](https://github.com/diegovieiradv/project-ultraemoji-combat)
+
