@@ -63,6 +63,8 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 
 ## Exercícios e fundamentos
 
+- [Cibersegurança · estudos DIO](https://github.com/diegovieiradv/project-cibersecurity-dio)
+
 - [challenge-amigo-secreto_pt-main](https://github.com/diegovieiradv/challenge-amigo-secreto_pt-main)
 - [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
 - [devclub](https://github.com/diegovieiradv/devclub)
