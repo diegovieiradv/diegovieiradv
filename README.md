@@ -50,6 +50,8 @@ Projeto em equipe do hackathon ONE / No Country para classificar conteúdo técn
 
 - Oracle Next Education (ONE/Alura) e formação Full Stack no DevClub.
 - Estudos de qualidade com Cypress, LGPD pela Faetec e análise de dados com R pela Fiocruz.
+- **Bootcamp Santander — Cibersegurança do Zero à Prática (DIO):** concluído em dezembro de 2026, com 37 horas de formação e desafios práticos sobre prevenção e mitigação de ameaças.
+- **Formação em Inglês (IFRS):** em andamento, com carga horária total prevista de 420 horas.
 - Em aprofundamento: arquitetura de software, testes de integração, cloud e automação de entrega.
 - [Ver certificações no portfólio](https://portfolio-diego-vieira.vercel.app/certificacoes)
 - [Explorar o mapa dos repositórios](docs/mapa-dos-projetos.md)
