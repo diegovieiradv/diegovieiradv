@@ -82,7 +82,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-cronometro](https://github.com/diegovieiradv/project-cronometro)
 - [project-instagram](https://github.com/diegovieiradv/project-instagram)
 - [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
-- [project-jokenpo](https://github.com/diegovieiradv/project-jokenpo)
+- [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
 - [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
 - [project-login](https://github.com/diegovieiradv/project-login)
 - [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
