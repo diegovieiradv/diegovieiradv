@@ -79,7 +79,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
 - [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
-- [project-cronometro](https://github.com/diegovieiradv/project-cronometro)
+- [Cronômetro](https://github.com/diegovieiradv/cronometro) — exercício de temporizadores, eventos e atualização do visor.
 - [project-instagram](https://github.com/diegovieiradv/project-instagram)
 - [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
@@ -88,7 +88,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
 - [Top Burguer](https://github.com/diegovieiradv/top-burguer) — exercício de JavaScript que usa quatro operações de arrays para exibir, transformar e filtrar um cardápio.
 - [project-nike](https://github.com/diegovieiradv/project-nike)
-- [project-petshop](https://github.com/diegovieiradv/project-petshop)
+- [Pet Nina](https://github.com/diegovieiradv/pet-nina) — protótipo responsivo de uma loja pet com menu para celular.
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
 - [project-shopping-mobile](https://github.com/diegovieiradv/project-shopping-mobile)
 - [project-supermario-dev](https://github.com/diegovieiradv/project-supermario-dev)
