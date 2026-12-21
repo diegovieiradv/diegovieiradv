@@ -92,5 +92,5 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
 - [Easy Shopping Mobile](https://github.com/diegovieiradv/easy-shopping-mobile) — exercício de layout responsivo em HTML e CSS.
 - [Jump Mario](https://github.com/diegovieiradv/project-supermario-dev)
-- [project-ultraemoji-combat](https://github.com/diegovieiradv/project-ultraemoji-combat)
+- [Ultra Emoji Combat](https://github.com/diegovieiradv/ultraemoji-combat) — simulação em Java de categoria, confronto e atualização de estatísticas.
 
