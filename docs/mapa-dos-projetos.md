@@ -7,10 +7,10 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 ## Projetos autorais e colaborativos
 
 - [TechMind · hackathon ONE / No Country](https://github.com/No-Country-simulation/G9-BR-Team-13) — projeto em equipe; contribuições na interface e na integração da base de conhecimento.
-- [Busca CEP](https://github.com/diegovieiradv/project-busca-cep)
-- [Sentinel](https://github.com/diegovieiradv/project-sentinel)
+- [Busca CEP](https://github.com/diegovieiradv/busca-cep) — API Java e interface web para consultar endereços brasileiros via ViaCEP.
+- [Sentinel](https://github.com/diegovieiradv/sentinel) — monitoramento HTTP, alertas e incidentes com isolamento entre organizações.
 - [Portfólio profissional](https://github.com/diegovieiradv/portfolio-diego-vieira)
-- [Astra Artillery](https://github.com/diegovieiradv/astra-artillery)
+- [Astra Artillery](https://github.com/diegovieiradv/astra-artillery) — jogo 2D por turnos com campanha, PWA e duelo online privado em beta.
 - [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main)
 - [AutoRent](https://github.com/diegovieiradv/project-car-rental)
 - [Code Connect](https://github.com/diegovieiradv/project-code-connect)
@@ -86,7 +86,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
 - [project-login](https://github.com/diegovieiradv/project-login)
 - [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
-- [project-model-arrays](https://github.com/diegovieiradv/project-model-arrays)
+- [Top Burguer](https://github.com/diegovieiradv/top-burguer) — exercício de JavaScript que usa quatro operações de arrays para exibir, transformar e filtrar um cardápio.
 - [project-nike](https://github.com/diegovieiradv/project-nike)
 - [project-petshop](https://github.com/diegovieiradv/project-petshop)
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
