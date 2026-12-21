@@ -68,7 +68,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [challenge-amigo-secreto_pt-main](https://github.com/diegovieiradv/challenge-amigo-secreto_pt-main)
 - [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
 - [devclub](https://github.com/diegovieiradv/devclub)
-- [html-css](https://github.com/diegovieiradv/html-css)
+- [Exercícios de HTML e CSS](https://github.com/diegovieiradv/html-css)
 - [logica-js-project2](https://github.com/diegovieiradv/logica-js-project2)
 - [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
 - [newproject](https://github.com/diegovieiradv/newproject)
@@ -80,7 +80,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
 - [Cronômetro](https://github.com/diegovieiradv/cronometro) — exercício de temporizadores, eventos e atualização do visor.
-- [project-instagram](https://github.com/diegovieiradv/project-instagram)
+- [Interface inspirada no Instagram](https://github.com/diegovieiradv/project-instagram)
 - [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
 - [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
@@ -91,6 +91,6 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [Pet Nina](https://github.com/diegovieiradv/pet-nina) — protótipo responsivo de uma loja pet com menu para celular.
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
 - [Easy Shopping Mobile](https://github.com/diegovieiradv/easy-shopping-mobile) — exercício de layout responsivo em HTML e CSS.
-- [project-supermario-dev](https://github.com/diegovieiradv/project-supermario-dev)
+- [Jump Mario](https://github.com/diegovieiradv/project-supermario-dev)
 - [project-ultraemoji-combat](https://github.com/diegovieiradv/project-ultraemoji-combat)
 
