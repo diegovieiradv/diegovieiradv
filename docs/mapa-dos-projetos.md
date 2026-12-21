@@ -72,10 +72,10 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [logica-js-project2](https://github.com/diegovieiradv/logica-js-project2)
 - [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
 - [newproject](https://github.com/diegovieiradv/newproject)
-- [project-android](https://github.com/diegovieiradv/project-android)
+- [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
 - [project-api-alurabooks](https://github.com/diegovieiradv/project-api-alurabooks)
 - [project-coca-cola](https://github.com/diegovieiradv/project-coca-cola)
-- [project-conta-banco](https://github.com/diegovieiradv/project-conta-banco)
+- [Conta Banco em Java](https://github.com/diegovieiradv/conta-banco-java) — exercício de orientação a objetos com estado em memória.
 - [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
 - [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
