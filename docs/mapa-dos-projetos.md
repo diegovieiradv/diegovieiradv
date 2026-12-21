@@ -74,20 +74,20 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [newproject](https://github.com/diegovieiradv/newproject)
 - [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
 - [project-api-alurabooks](https://github.com/diegovieiradv/project-api-alurabooks)
-- [project-coca-cola](https://github.com/diegovieiradv/project-coca-cola)
+- [Landing page inspirada na Coca-Cola](https://github.com/diegovieiradv/project-coca-cola) — estudo de composição visual em HTML e CSS.
 - [Conta Banco em Java](https://github.com/diegovieiradv/conta-banco-java) — exercício de orientação a objetos com estado em memória.
 - [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
 - [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
 - [Cronômetro](https://github.com/diegovieiradv/cronometro) — exercício de temporizadores, eventos e atualização do visor.
 - [Interface inspirada no Instagram](https://github.com/diegovieiradv/project-instagram)
-- [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
+- [Plataforma de vídeos em Java](https://github.com/diegovieiradv/plataforma-videos-java) — exercício de orientação a objetos com vídeos e espectadores.
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
 - [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
 - [Tela de login](https://github.com/diegovieiradv/project-login) — protótipo responsivo de formulário, sem autenticação.
 - [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
 - [Top Burguer](https://github.com/diegovieiradv/top-burguer) — exercício de JavaScript que usa quatro operações de arrays para exibir, transformar e filtrar um cardápio.
-- [project-nike](https://github.com/diegovieiradv/project-nike)
+- [Vitrine interativa de tênis](https://github.com/diegovieiradv/project-nike) — troca visual em JavaScript, sem compras reais.
 - [Pet Nina](https://github.com/diegovieiradv/pet-nina) — protótipo responsivo de uma loja pet com menu para celular.
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
 - [Easy Shopping Mobile](https://github.com/diegovieiradv/easy-shopping-mobile) — exercício de layout responsivo em HTML e CSS.
