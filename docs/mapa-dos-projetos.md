@@ -84,13 +84,13 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-java-oop-video-platform](https://github.com/diegovieiradv/project-java-oop-video-platform)
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
 - [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
-- [project-login](https://github.com/diegovieiradv/project-login)
+- [Tela de login](https://github.com/diegovieiradv/project-login) — protótipo responsivo de formulário, sem autenticação.
 - [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
 - [Top Burguer](https://github.com/diegovieiradv/top-burguer) — exercício de JavaScript que usa quatro operações de arrays para exibir, transformar e filtrar um cardápio.
 - [project-nike](https://github.com/diegovieiradv/project-nike)
 - [Pet Nina](https://github.com/diegovieiradv/pet-nina) — protótipo responsivo de uma loja pet com menu para celular.
 - [project-secret-number](https://github.com/diegovieiradv/project-secret-number)
-- [project-shopping-mobile](https://github.com/diegovieiradv/project-shopping-mobile)
+- [Easy Shopping Mobile](https://github.com/diegovieiradv/easy-shopping-mobile) — exercício de layout responsivo em HTML e CSS.
 - [project-supermario-dev](https://github.com/diegovieiradv/project-supermario-dev)
 - [project-ultraemoji-combat](https://github.com/diegovieiradv/project-ultraemoji-combat)
 
