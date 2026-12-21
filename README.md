@@ -17,14 +17,14 @@ Consulta de endereços brasileiros via ViaCEP. A API separa validação, consult
 
 `Java 21` · `Spring Boot` · `Next.js` · `TypeScript` · `Docker`
 
-[Aplicação](https://project-busca-cep.vercel.app/) · [Código e testes](https://github.com/diegovieiradv/project-busca-cep)
+[Aplicação](https://project-busca-cep.vercel.app/) · [Código e testes](https://github.com/diegovieiradv/busca-cep)
 
 ### 02 · Sentinel
 Plataforma de observabilidade que conecta monitoramento HTTP, métricas, alertas e incidentes. Um ponto de arquitetura que vale olhar é como o backend separa dados entre organizações e aplica permissões por papel.
 
 `Java 21` · `Spring Boot` · `Next.js` · `PostgreSQL` · `Flyway`
 
-[Prévia da interface](https://project-sentinel-kohl.vercel.app/) · [Código e arquitetura](https://github.com/diegovieiradv/project-sentinel)
+[Prévia da interface](https://project-sentinel-kohl.vercel.app/) · [Código e arquitetura](https://github.com/diegovieiradv/sentinel)
 
 ### 03 · TechMind
 Projeto em equipe do hackathon ONE / No Country para classificar conteúdo técnico. Contribuí na interface, na integração da base de conhecimento com o backend e em filtros de confiança dos resultados.
