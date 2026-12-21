@@ -12,6 +12,8 @@ Estudo Análise e Desenvolvimento de Sistemas na UniCesumar. Meu foco é back-en
 
 ## Projetos em destaque
 
+Quer avaliar meu trabalho em poucos minutos? Comece pelo **Busca CEP** para ver uma API com testes, pelo **Sentinel** para entender como modelei permissões e isolamento de dados ou pelo **TechMind** para ver uma contribuição em equipe.
+
 ### 01 · Busca CEP
 Consulta de endereços brasileiros via ViaCEP. A API separa validação, consulta ao provedor e tratamento de erros. A interface mostra carregamento, resultado e falhas. No último recorte auditado, passaram **62 testes Java e 9 de front-end**.
 
@@ -33,11 +35,20 @@ Projeto em equipe do hackathon ONE / No Country para classificar conteúdo técn
 
 [Repositório da equipe](https://github.com/No-Country-simulation/G9-BR-Team-13) · [Exemplo da minha contribuição](https://github.com/No-Country-simulation/G9-BR-Team-13/commit/dd3ea674)
 
+### 04 · Astra Artillery
+Jogo autoral de estratégia 2D por turnos para navegador, com campanha e duelo privado online em beta. O projeto mostra como integrei física e combate em Phaser a uma interface web instalável.
+
+`Next.js` · `TypeScript` · `Phaser` · `Supabase`
+
+[Jogar](https://astra-artillery.vercel.app/) · [Código e decisões técnicas](https://github.com/diegovieiradv/astra-artillery)
+
 ## Trajetória
 
-- **2024 · Fundamentos web:** HTML, CSS e JavaScript em exercícios e interfaces responsivas.
+- **2024 · Fundamentos web:** HTML, CSS e JavaScript em exercícios e interfaces responsivas. O [Top Burguer](https://github.com/diegovieiradv/top-burguer) mostra a prática com arrays e interação com a página.
 - **2025 · APIs e banco de dados:** início da graduação em ADS e prática com Java, Spring, SQL e testes no DevClub e no ONE/Alura.
 - **2026 · Projetos e colaboração:** publicação do Busca CEP, desenvolvimento do Sentinel, certificação Oracle Cloud Infrastructure Foundations Associate e participação no hackathon TechMind.
+
+[Ver o mapa dos projetos por área](docs/mapa-dos-projetos.md)
 
 ## Tecnologias que uso nos projetos
 
@@ -54,6 +65,5 @@ Projeto em equipe do hackathon ONE / No Country para classificar conteúdo técn
 - **Formação em Inglês (IFRS):** em andamento, com carga horária total prevista de 420 horas.
 - Em aprofundamento: arquitetura de software, testes de integração, cloud e automação de entrega.
 - [Ver certificações no portfólio](https://portfolio-diego-vieira.vercel.app/certificacoes)
-- [Explorar o mapa dos repositórios](docs/mapa-dos-projetos.md)
 
 </details>
