@@ -74,13 +74,13 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [fundamentos-java](https://github.com/diegovieiradv/fundamentos-java)
 - [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
 - [alurabooks-api](https://github.com/diegovieiradv/alurabooks-api)
-- [Landing page inspirada na Coca-Cola](https://github.com/diegovieiradv/project-coca-cola) — estudo de composição visual em HTML e CSS.
+- [Landing page inspirada na Coca-Cola](https://github.com/diegovieiradv/coca-cola-landing-estudo) — estudo de composição visual em HTML e CSS.
 - [Conta Banco em Java](https://github.com/diegovieiradv/conta-banco-java) — exercício de orientação a objetos com estado em memória.
 - [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
 - [conversor-moedas-java](https://github.com/diegovieiradv/conversor-moedas-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
 - [Cronômetro](https://github.com/diegovieiradv/cronometro) — exercício de temporizadores, eventos e atualização do visor.
-- [Interface inspirada no Instagram](https://github.com/diegovieiradv/project-instagram)
+- [Interface inspirada no Instagram](https://github.com/diegovieiradv/instagram-login-estudo)
 - [Plataforma de vídeos em Java](https://github.com/diegovieiradv/plataforma-videos-java) — exercício de orientação a objetos com vídeos e espectadores.
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
 - [cadastro-livros-c](https://github.com/diegovieiradv/cadastro-livros-c)
