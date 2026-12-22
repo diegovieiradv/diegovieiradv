@@ -51,7 +51,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-cadastro-usuarios](https://github.com/diegovieiradv/project-cadastro-usuarios)
 - [project-node.js](https://github.com/diegovieiradv/project-node.js)
 - [project-perfil](https://github.com/diegovieiradv/project-perfil)
-- [project-buscador-de-filmes](https://github.com/diegovieiradv/project-buscador-de-filmes)
+- [buscador-de-filmes](https://github.com/diegovieiradv/buscador-de-filmes)
 - [project-screenmatch-interface](https://github.com/diegovieiradv/project-screenmatch-interface)
 - [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
 - [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
@@ -73,19 +73,19 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
 - [fundamentos-java](https://github.com/diegovieiradv/fundamentos-java)
 - [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
-- [project-api-alurabooks](https://github.com/diegovieiradv/project-api-alurabooks)
+- [alurabooks-api](https://github.com/diegovieiradv/alurabooks-api)
 - [Landing page inspirada na Coca-Cola](https://github.com/diegovieiradv/project-coca-cola) — estudo de composição visual em HTML e CSS.
 - [Conta Banco em Java](https://github.com/diegovieiradv/conta-banco-java) — exercício de orientação a objetos com estado em memória.
 - [project-conversor-de-moedas](https://github.com/diegovieiradv/project-conversor-de-moedas)
-- [project-conversor-de-moedas-challenge-one-java](https://github.com/diegovieiradv/project-conversor-de-moedas-challenge-one-java)
+- [conversor-moedas-java](https://github.com/diegovieiradv/conversor-moedas-java)
 - [project-cordel](https://github.com/diegovieiradv/project-cordel)
 - [Cronômetro](https://github.com/diegovieiradv/cronometro) — exercício de temporizadores, eventos e atualização do visor.
 - [Interface inspirada no Instagram](https://github.com/diegovieiradv/project-instagram)
 - [Plataforma de vídeos em Java](https://github.com/diegovieiradv/plataforma-videos-java) — exercício de orientação a objetos com vídeos e espectadores.
 - [Jokenpô](https://github.com/diegovieiradv/jokenpo) — jogo local em JavaScript, com escolhas aleatórias da máquina e placar.
-- [project-livraria-cadastro-livros](https://github.com/diegovieiradv/project-livraria-cadastro-livros)
+- [cadastro-livros-c](https://github.com/diegovieiradv/cadastro-livros-c)
 - [Tela de login](https://github.com/diegovieiradv/project-login) — protótipo responsivo de formulário, sem autenticação.
-- [project-minhas-musicas](https://github.com/diegovieiradv/project-minhas-musicas)
+- [minhas-musicas-java](https://github.com/diegovieiradv/minhas-musicas-java)
 - [Top Burguer](https://github.com/diegovieiradv/top-burguer) — exercício de JavaScript que usa quatro operações de arrays para exibir, transformar e filtrar um cardápio.
 - [Vitrine interativa de tênis](https://github.com/diegovieiradv/project-nike) — troca visual em JavaScript, sem compras reais.
 - [Pet Nina](https://github.com/diegovieiradv/pet-nina) — protótipo responsivo de uma loja pet com menu para celular.
