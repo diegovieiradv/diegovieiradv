@@ -29,7 +29,7 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 - [alura-agente-rag](https://github.com/diegovieiradv/alura-agente-rag)
 - [project-nlw-ia](https://github.com/diegovieiradv/project-nlw-ia)
 - [nlw-sports-ia](https://github.com/diegovieiradv/nlw-sports-ia)
-- [project-netflix-com-ia](https://github.com/diegovieiradv/project-netflix-com-ia)
+- [FLIXIO — interface de catálogo](https://github.com/diegovieiradv/project-netflix-com-ia) — catálogo local e perfis de demonstração, sem integração de IA na versão auditada.
 - [animacoes-css-ia](https://github.com/diegovieiradv/animacoes-css-ia)
 - [Laboratório Cypress](https://github.com/diegovieiradv/testes-cypress)
 - [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/estudo-oci-infraestrutura)
@@ -42,7 +42,7 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/med-fisio-api), [Dev Burguer Full Stack](https://github.com/diegovieiradv/dev-burguer-fullstack) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
 
 - [med-fisio-api-inicial](https://github.com/diegovieiradv/med-fisio-api-inicial)
-- [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med)
+- [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med) · repositório inicializado sem aplicação disponível; não é a API Med Fisio.
 - [med-fisio-web](https://github.com/diegovieiradv/med-fisio-web)
 - [voll-med-testes](https://github.com/diegovieiradv/voll-med-testes)
 - [dev-burguer-api](https://github.com/diegovieiradv/dev-burguer-api)
@@ -56,9 +56,9 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
 - [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
 - [screenfrases-web](https://github.com/diegovieiradv/screenfrases-web)
-- [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork
-- [project-test](https://github.com/diegovieiradv/project-test)
-- [teste](https://github.com/diegovieiradv/teste)
+- [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork de perfil de outra pessoa; não é um projeto autoral.
+- [project-test](https://github.com/diegovieiradv/project-test) · repositório de teste, sem aplicação.
+- [teste](https://github.com/diegovieiradv/teste) · repositório de teste, sem aplicação.
 - [site-teste](https://github.com/diegovieiradv/site-teste)
 
 ## Exercícios e fundamentos
