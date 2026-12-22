@@ -54,10 +54,10 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [buscador-de-filmes](https://github.com/diegovieiradv/buscador-de-filmes)
 - [screenmatch-web](https://github.com/diegovieiradv/screenmatch-web)
 - [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
-- [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
+- [screenmatch-jpa](https://github.com/diegovieiradv/screenmatch-jpa) · fork
 - [screenfrases-web](https://github.com/diegovieiradv/screenfrases-web)
 - [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork de perfil de outra pessoa; não é um projeto autoral.
-- [project-test](https://github.com/diegovieiradv/project-test) · repositório de teste, sem aplicação.
+- [consulta-veiculos-rascunho](https://github.com/diegovieiradv/consulta-veiculos-rascunho) · rascunho de consulta de veículos, sem aplicação implementada.
 - [teste](https://github.com/diegovieiradv/teste) · repositório de teste, sem aplicação.
 - [site-teste](https://github.com/diegovieiradv/site-teste)
 
