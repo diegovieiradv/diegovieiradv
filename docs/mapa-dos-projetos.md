@@ -65,13 +65,13 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 
 - [Cibersegurança · estudos DIO](https://github.com/diegovieiradv/project-cibersecurity-dio)
 
-- [challenge-amigo-secreto_pt-main](https://github.com/diegovieiradv/challenge-amigo-secreto_pt-main)
+- [amigo-secreto](https://github.com/diegovieiradv/amigo-secreto)
 - [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
 - [devclub](https://github.com/diegovieiradv/devclub)
 - [Exercícios de HTML e CSS](https://github.com/diegovieiradv/html-css)
 - [logica-js-project2](https://github.com/diegovieiradv/logica-js-project2)
 - [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
-- [newproject](https://github.com/diegovieiradv/newproject)
+- [fundamentos-java](https://github.com/diegovieiradv/fundamentos-java)
 - [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
 - [project-api-alurabooks](https://github.com/diegovieiradv/project-api-alurabooks)
 - [Landing page inspirada na Coca-Cola](https://github.com/diegovieiradv/project-coca-cola) — estudo de composição visual em HTML e CSS.
