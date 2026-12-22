@@ -12,8 +12,8 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 - [Portfólio profissional](https://github.com/diegovieiradv/portfolio-diego-vieira)
 - [Astra Artillery](https://github.com/diegovieiradv/astra-artillery) — jogo 2D por turnos com campanha, PWA e duelo online privado em beta.
 - [Dev Burguer Full Stack](https://github.com/diegovieiradv/dev-burguer-fullstack)
-- [AutoRent](https://github.com/diegovieiradv/project-car-rental)
-- [Code Connect](https://github.com/diegovieiradv/project-code-connect)
+- [AutoRent](https://github.com/diegovieiradv/autorent)
+- [Code Connect](https://github.com/diegovieiradv/code-connect)
 
 ## Java, APIs e integração
 
@@ -48,9 +48,9 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [dev-burguer-api](https://github.com/diegovieiradv/dev-burguer-api)
 - [dev-burguer-api-inicial](https://github.com/diegovieiradv/dev-burguer-api-inicial)
 - [dev-burguer-web-inicial](https://github.com/diegovieiradv/dev-burguer-web-inicial)
-- [project-cadastro-usuarios](https://github.com/diegovieiradv/project-cadastro-usuarios)
-- [project-node.js](https://github.com/diegovieiradv/project-node.js)
-- [project-perfil](https://github.com/diegovieiradv/project-perfil)
+- [cadastro-usuarios-web](https://github.com/diegovieiradv/cadastro-usuarios-web)
+- [cadastro-usuarios-api](https://github.com/diegovieiradv/cadastro-usuarios-api)
+- [portfolio-2025](https://github.com/diegovieiradv/portfolio-2025)
 - [buscador-de-filmes](https://github.com/diegovieiradv/buscador-de-filmes)
 - [screenmatch-web](https://github.com/diegovieiradv/screenmatch-web)
 - [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
