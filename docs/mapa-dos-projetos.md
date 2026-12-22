@@ -69,8 +69,8 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
 - [devclub](https://github.com/diegovieiradv/devclub)
 - [Exercícios de HTML e CSS](https://github.com/diegovieiradv/html-css)
-- [logica-js-project2](https://github.com/diegovieiradv/logica-js-project2)
-- [logica-js-project_inicial](https://github.com/diegovieiradv/logica-js-project_inicial)
+- [numero-secreto-dom](https://github.com/diegovieiradv/numero-secreto-dom)
+- [numero-secreto-logica](https://github.com/diegovieiradv/numero-secreto-logica)
 - [fundamentos-java](https://github.com/diegovieiradv/fundamentos-java)
 - [História do mascote do Android](https://github.com/diegovieiradv/project-android) — artigo ilustrado e exercício de HTML e CSS.
 - [alurabooks-api](https://github.com/diegovieiradv/alurabooks-api)
