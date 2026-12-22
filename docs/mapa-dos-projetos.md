@@ -17,12 +17,12 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 
 ## Java, APIs e integração
 
-- [ForumHub](https://github.com/diegovieiradv/project-forum)
-- [Med Fisio (repositório principal)](https://github.com/diegovieiradv/project-api-med-fisio)
+- [ForumHub](https://github.com/diegovieiradv/forumhub-api)
+- [Med Fisio (repositório principal)](https://github.com/diegovieiradv/med-fisio-api)
 - [LiterAlura](https://github.com/diegovieiradv/literalura)
 - [tabela-fipe](https://github.com/diegovieiradv/tabela-fipe)
-- [project-screensound-java](https://github.com/diegovieiradv/project-screensound-java)
-- [project-frases-series-filmes](https://github.com/diegovieiradv/project-frases-series-filmes)
+- [screensound-java](https://github.com/diegovieiradv/screensound-java)
+- [frases-series-filmes-api](https://github.com/diegovieiradv/frases-series-filmes-api)
 
 ## IA, cloud e qualidade
 
@@ -39,12 +39,12 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 
 ## Versões anteriores, complementos e forks
 
-Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/project-api-med-fisio), [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
+Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/med-fisio-api), [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
 
-- [project-api](https://github.com/diegovieiradv/project-api)
+- [med-fisio-api-inicial](https://github.com/diegovieiradv/med-fisio-api-inicial)
 - [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med)
-- [project-api-med-fisio-web](https://github.com/diegovieiradv/project-api-med-fisio-web)
-- [project-med-voll-teste-gpt](https://github.com/diegovieiradv/project-med-voll-teste-gpt)
+- [med-fisio-web](https://github.com/diegovieiradv/med-fisio-web)
+- [voll-med-testes](https://github.com/diegovieiradv/voll-med-testes)
 - [project-dev-burguer-api](https://github.com/diegovieiradv/project-dev-burguer-api)
 - [project-dev-burguer-api-reserv](https://github.com/diegovieiradv/project-dev-burguer-api-reserv)
 - [project-dev-burguer-front-2](https://github.com/diegovieiradv/project-dev-burguer-front-2)
@@ -52,10 +52,10 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-node.js](https://github.com/diegovieiradv/project-node.js)
 - [project-perfil](https://github.com/diegovieiradv/project-perfil)
 - [buscador-de-filmes](https://github.com/diegovieiradv/buscador-de-filmes)
-- [project-screenmatch-interface](https://github.com/diegovieiradv/project-screenmatch-interface)
+- [screenmatch-web](https://github.com/diegovieiradv/screenmatch-web)
 - [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
 - [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
-- [project-screenfrases-interface](https://github.com/diegovieiradv/project-screenfrases-interface)
+- [screenfrases-web](https://github.com/diegovieiradv/screenfrases-web)
 - [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork
 - [project-test](https://github.com/diegovieiradv/project-test)
 - [teste](https://github.com/diegovieiradv/teste)
