@@ -11,7 +11,7 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 - [Sentinel](https://github.com/diegovieiradv/sentinel) — monitoramento HTTP, alertas e incidentes com isolamento entre organizações.
 - [Portfólio profissional](https://github.com/diegovieiradv/portfolio-diego-vieira)
 - [Astra Artillery](https://github.com/diegovieiradv/astra-artillery) — jogo 2D por turnos com campanha, PWA e duelo online privado em beta.
-- [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main)
+- [Dev Burguer Full Stack](https://github.com/diegovieiradv/dev-burguer-fullstack)
 - [AutoRent](https://github.com/diegovieiradv/project-car-rental)
 - [Code Connect](https://github.com/diegovieiradv/project-code-connect)
 
@@ -32,22 +32,22 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 - [project-netflix-com-ia](https://github.com/diegovieiradv/project-netflix-com-ia)
 - [project-ia](https://github.com/diegovieiradv/project-ia)
 - [Laboratório Cypress](https://github.com/diegovieiradv/testes-cypress)
-- [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/project-oracle-loud-infrastructure-banco-de-dados-e-infraestrutura-como-codigo-main)
-- [OCI: implantação de aplicação](https://github.com/diegovieiradv/oracle-cloud-infrastructure-implantacao-de-uma-aplicacao-na-nuvem-main)
+- [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/estudo-oci-infraestrutura)
+- [OCI: implantação de aplicação](https://github.com/diegovieiradv/estudo-oci-implantacao)
 - [dio-desafio-feedback-bancario](https://github.com/diegovieiradv/dio-desafio-feedback-bancario)
 - [spring-boot-notebooklm](https://github.com/diegovieiradv/spring-boot-notebooklm)
 
 ## Versões anteriores, complementos e forks
 
-Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/med-fisio-api), [Dev Burguer Full Stack](https://github.com/diegovieiradv/project-dev-burguer-fullstack-main) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
+Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/med-fisio-api), [Dev Burguer Full Stack](https://github.com/diegovieiradv/dev-burguer-fullstack) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
 
 - [med-fisio-api-inicial](https://github.com/diegovieiradv/med-fisio-api-inicial)
 - [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med)
 - [med-fisio-web](https://github.com/diegovieiradv/med-fisio-web)
 - [voll-med-testes](https://github.com/diegovieiradv/voll-med-testes)
-- [project-dev-burguer-api](https://github.com/diegovieiradv/project-dev-burguer-api)
-- [project-dev-burguer-api-reserv](https://github.com/diegovieiradv/project-dev-burguer-api-reserv)
-- [project-dev-burguer-front-2](https://github.com/diegovieiradv/project-dev-burguer-front-2)
+- [dev-burguer-api](https://github.com/diegovieiradv/dev-burguer-api)
+- [dev-burguer-api-inicial](https://github.com/diegovieiradv/dev-burguer-api-inicial)
+- [dev-burguer-web-inicial](https://github.com/diegovieiradv/dev-burguer-web-inicial)
 - [project-cadastro-usuarios](https://github.com/diegovieiradv/project-cadastro-usuarios)
 - [project-node.js](https://github.com/diegovieiradv/project-node.js)
 - [project-perfil](https://github.com/diegovieiradv/project-perfil)
