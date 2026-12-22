@@ -28,9 +28,9 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 
 - [alura-agente-rag](https://github.com/diegovieiradv/alura-agente-rag)
 - [project-nlw-ia](https://github.com/diegovieiradv/project-nlw-ia)
-- [project-nlw-sports-ia](https://github.com/diegovieiradv/project-nlw-sports-ia)
+- [nlw-sports-ia](https://github.com/diegovieiradv/nlw-sports-ia)
 - [project-netflix-com-ia](https://github.com/diegovieiradv/project-netflix-com-ia)
-- [project-ia](https://github.com/diegovieiradv/project-ia)
+- [animacoes-css-ia](https://github.com/diegovieiradv/animacoes-css-ia)
 - [Laboratório Cypress](https://github.com/diegovieiradv/testes-cypress)
 - [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/estudo-oci-infraestrutura)
 - [OCI: implantação de aplicação](https://github.com/diegovieiradv/estudo-oci-implantacao)
