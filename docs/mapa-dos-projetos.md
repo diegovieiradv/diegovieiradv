@@ -19,8 +19,8 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 
 - [ForumHub](https://github.com/diegovieiradv/project-forum)
 - [Med Fisio (repositório principal)](https://github.com/diegovieiradv/project-api-med-fisio)
-- [LiterAlura](https://github.com/diegovieiradv/project-challenge-literalura)
-- [project-tabela-fipe](https://github.com/diegovieiradv/project-tabela-fipe)
+- [LiterAlura](https://github.com/diegovieiradv/literalura)
+- [tabela-fipe](https://github.com/diegovieiradv/tabela-fipe)
 - [project-screensound-java](https://github.com/diegovieiradv/project-screensound-java)
 - [project-frases-series-filmes](https://github.com/diegovieiradv/project-frases-series-filmes)
 
@@ -31,11 +31,11 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 - [project-nlw-sports-ia](https://github.com/diegovieiradv/project-nlw-sports-ia)
 - [project-netflix-com-ia](https://github.com/diegovieiradv/project-netflix-com-ia)
 - [project-ia](https://github.com/diegovieiradv/project-ia)
-- [Laboratório Cypress](https://github.com/diegovieiradv/project-teste-de-cypress)
+- [Laboratório Cypress](https://github.com/diegovieiradv/testes-cypress)
 - [OCI: banco de dados e infraestrutura como código](https://github.com/diegovieiradv/project-oracle-loud-infrastructure-banco-de-dados-e-infraestrutura-como-codigo-main)
 - [OCI: implantação de aplicação](https://github.com/diegovieiradv/oracle-cloud-infrastructure-implantacao-de-uma-aplicacao-na-nuvem-main)
 - [dio-desafio-feedback-bancario](https://github.com/diegovieiradv/dio-desafio-feedback-bancario)
-- [project-java-spring-boot-notebooklm](https://github.com/diegovieiradv/project-java-spring-boot-notebooklm)
+- [spring-boot-notebooklm](https://github.com/diegovieiradv/spring-boot-notebooklm)
 
 ## Versões anteriores, complementos e forks
 
@@ -53,7 +53,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 - [project-perfil](https://github.com/diegovieiradv/project-perfil)
 - [project-buscador-de-filmes](https://github.com/diegovieiradv/project-buscador-de-filmes)
 - [project-screenmatch-interface](https://github.com/diegovieiradv/project-screenmatch-interface)
-- [project-screenmatch-sem-web](https://github.com/diegovieiradv/project-screenmatch-sem-web)
+- [screenmatch-terminal](https://github.com/diegovieiradv/screenmatch-terminal)
 - [project-java-screenmatch-com-jpa](https://github.com/diegovieiradv/project-java-screenmatch-com-jpa) · fork
 - [project-screenfrases-interface](https://github.com/diegovieiradv/project-screenfrases-interface)
 - [Larissakich](https://github.com/diegovieiradv/Larissakich) · fork
