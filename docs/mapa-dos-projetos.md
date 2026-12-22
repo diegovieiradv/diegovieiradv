@@ -27,7 +27,7 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 ## IA, cloud e qualidade
 
 - [alura-agente-rag](https://github.com/diegovieiradv/alura-agente-rag)
-- [project-nlw-ia](https://github.com/diegovieiradv/project-nlw-ia)
+- [nlw-ia](https://github.com/diegovieiradv/nlw-ia)
 - [nlw-sports-ia](https://github.com/diegovieiradv/nlw-sports-ia)
 - [FLIXIO — interface de catálogo](https://github.com/diegovieiradv/project-netflix-com-ia) — catálogo local e perfis de demonstração, sem integração de IA na versão auditada.
 - [animacoes-css-ia](https://github.com/diegovieiradv/animacoes-css-ia)
@@ -42,7 +42,7 @@ Uso este mapa para separar os projetos que representam meu trabalho atual dos ex
 Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovieiradv/med-fisio-api), [Dev Burguer Full Stack](https://github.com/diegovieiradv/dev-burguer-fullstack) e o [portfólio atual](https://github.com/diegovieiradv/portfolio-diego-vieira). Os forks mantêm o vínculo com os autores originais.
 
 - [med-fisio-api-inicial](https://github.com/diegovieiradv/med-fisio-api-inicial)
-- [project-api-fisio-med](https://github.com/diegovieiradv/project-api-fisio-med) · repositório inicializado sem aplicação disponível; não é a API Med Fisio.
+- [med-fisio-api-rascunho](https://github.com/diegovieiradv/med-fisio-api-rascunho) · repositório inicializado sem aplicação disponível; não é a API Med Fisio.
 - [med-fisio-web](https://github.com/diegovieiradv/med-fisio-web)
 - [voll-med-testes](https://github.com/diegovieiradv/voll-med-testes)
 - [dev-burguer-api](https://github.com/diegovieiradv/dev-burguer-api)
@@ -63,7 +63,7 @@ Para avaliar os projetos atuais, prefira [Med Fisio](https://github.com/diegovie
 
 ## Exercícios e fundamentos
 
-- [Cibersegurança · estudos DIO](https://github.com/diegovieiradv/project-cibersecurity-dio)
+- [Cibersegurança · estudos DIO](https://github.com/diegovieiradv/ciberseguranca-dio-estudos)
 
 - [amigo-secreto](https://github.com/diegovieiradv/amigo-secreto)
 - [curso-react-alurabooks](https://github.com/diegovieiradv/curso-react-alurabooks)
